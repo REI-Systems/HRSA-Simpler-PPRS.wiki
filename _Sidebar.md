@@ -1,22 +1,23 @@
-**[🏠 Home](Home)**
+## [**PPRS**](Home)
+*Community Development Platform*
 
 ---
 
-### Overview
+**Getting Started**
 - [Architecture](Architecture)
-- [Getting Started](Getting-Started)
+- [Setup Guide](Getting-Started)
 
-### Development
+**Development**
 - [Backend](Backend)
 - [Frontend](Frontend)
 - [Database](Database)
 
-### Features
-- [Site Visit Plans (SVP)](Site-Visit-Plans-(SVP))
+**Features**
+- [Site Visit Plans](Site-Visit-Plans-(SVP))
 
-### Reference
+**Reference**
 - [API Reference](API-Reference)
-- [Environment Configuration](Environment-Configuration)
+- [Environment Config](Environment-Configuration)
 
-### Deployment
-- [Deployment](Deployment)
+**Deployment**
+- [Docker & Azure](Deployment)
